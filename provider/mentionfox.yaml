@@ -1,0 +1,27 @@
+identity:
+  author: mentionfox
+  name: mentionfox
+  label:
+    en_US: MentionFox
+  description:
+    en_US: "A short brief on a person or company, what people said about a brand today, and companies with a recent reason to buy from you."
+  icon: icon.svg
+credentials_for_provider:
+  mentionfox_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: MentionFox access key
+    placeholder:
+      en_US: mf_pat_...
+    help:
+      en_US: Make an access key
+      url: https://mentionfox.com/dashboard/mcp-token
+tools:
+  - tools/get_snapshot.yaml
+  - tools/scan_for_mentions.yaml
+  - tools/find_buyers_now.yaml
+  - tools/get_my_recent_research.yaml
+extra:
+  python:
+    source: provider/mentionfox.py

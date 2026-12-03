@@ -1,0 +1,22 @@
+identity:
+  name: get_my_recent_research
+  author: mentionfox
+  label:
+    en_US: "What I already looked up"
+description:
+  human:
+    en_US: "What this MentionFox account has already looked up: the people researched, the write-ups made and recent calls. Free: nothing is charged and nothing is looked up. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+  llm: "What this MentionFox account has already looked up: the people researched, the write-ups made and recent calls. Free: nothing is charged and nothing is looked up. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+parameters:
+  - name: limit
+    type: number
+    required: false
+    label:
+      en_US: "How many"
+    human_description:
+      en_US: "How many items of each kind, 1 to 50. Default 10."
+    llm_description: "How many items of each kind, 1 to 50. Default 10."
+    form: llm
+extra:
+  python:
+    source: tools/get_my_recent_research.py

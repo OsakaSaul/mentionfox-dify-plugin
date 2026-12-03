@@ -1,0 +1,62 @@
+identity:
+  name: get_snapshot
+  author: mentionfox
+  label:
+    en_US: "Snapshot of a person or company"
+description:
+  human:
+    en_US: "A short brief on one person or company before you meet them: who they are, what the record shows, what stands out. Give the subject and its kind. Asking again for the same subject returns the brief already written, free. Do not use it for credit, employment or housing decisions. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+  llm: "A short brief on one person or company before you meet them: who they are, what the record shows, what stands out. Give the subject and its kind. Asking again for the same subject returns the brief already written, free. Do not use it for credit, employment or housing decisions. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+parameters:
+  - name: subject
+    type: string
+    required: true
+    label:
+      en_US: "Subject"
+    human_description:
+      en_US: "Who or what the brief is about: a person's name or a firm. Add the employer or domain if the name is common."
+    llm_description: "Who or what the brief is about: a person's name or a firm. Add the employer or domain if the name is common."
+    form: llm
+  - name: subject_type
+    type: select
+    required: true
+    label:
+      en_US: "Kind of subject"
+    human_description:
+      en_US: "Which kind of subject this is."
+    llm_description: "Which kind of subject this is."
+    form: llm
+    options:
+      - value: company
+        label:
+          en_US: "company"
+      - value: founder
+        label:
+          en_US: "founder"
+      - value: investor
+        label:
+          en_US: "investor"
+      - value: executive
+        label:
+          en_US: "executive"
+      - value: vc_firm
+        label:
+          en_US: "vc firm"
+      - value: publication
+        label:
+          en_US: "publication"
+      - value: physician
+        label:
+          en_US: "physician"
+  - name: company
+    type: string
+    required: false
+    label:
+      en_US: "Employer or domain"
+    human_description:
+      en_US: "Optional. The organisation they are with, when the name alone could mean several people."
+    llm_description: "Optional. The organisation they are with, when the name alone could mean several people."
+    form: llm
+extra:
+  python:
+    source: tools/get_snapshot.py

@@ -1,0 +1,31 @@
+identity:
+  name: scan_for_mentions
+  author: mentionfox
+  label:
+    en_US: "What people said about it today"
+description:
+  human:
+    en_US: "What people said about a brand, product, topic or person in the last day: posts, comments and articles, each with where it was said, a link and whether it read as positive or negative. Narrow the places with the sources field. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+  llm: "What people said about a brand, product, topic or person in the last day: posts, comments and articles, each with where it was said, a link and whether it read as positive or negative. Narrow the places with the sources field. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+parameters:
+  - name: topic
+    type: string
+    required: true
+    label:
+      en_US: "Topic"
+    human_description:
+      en_US: "The brand, product, topic or person to look for."
+    llm_description: "The brand, product, topic or person to look for."
+    form: llm
+  - name: hours_back
+    type: number
+    required: false
+    label:
+      en_US: "Hours back"
+    human_description:
+      en_US: "1 to 24. Default 24."
+    llm_description: "1 to 24. Default 24."
+    form: llm
+extra:
+  python:
+    source: tools/scan_for_mentions.py

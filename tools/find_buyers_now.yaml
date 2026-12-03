@@ -1,0 +1,22 @@
+identity:
+  name: find_buyers_now
+  author: mentionfox
+  label:
+    en_US: "Companies with a reason to buy now"
+description:
+  human:
+    en_US: "Give the website of the business you sell for. MentionFox reads it to learn what you sell, then lists recent companies with a filed reason to buy from you this month, each with the record it came from. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+  llm: "Give the website of the business you sell for. MentionFox reads it to learn what you sell, then lists recent companies with a filed reason to buy from you this month, each with the record it came from. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: "Your website"
+    human_description:
+      en_US: "The website of the business you sell for, for example https://example.com."
+    llm_description: "The website of the business you sell for, for example https://example.com."
+    form: llm
+extra:
+  python:
+    source: tools/find_buyers_now.py
