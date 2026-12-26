@@ -5,8 +5,8 @@ identity:
     en_US: "Snapshot of a person or company"
 description:
   human:
-    en_US: "A short brief on one person or company before you meet them: who they are, what the record shows, what stands out. Give the subject and its kind. Asking again for the same subject returns the brief already written, free. Do not use it for credit, employment or housing decisions. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
-  llm: "A short brief on one person or company before you meet them: who they are, what the record shows, what stands out. Give the subject and its kind. Asking again for the same subject returns the brief already written, free. Do not use it for credit, employment or housing decisions. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+    en_US: "A short brief on one person or company before you meet them: who they are, what the record shows, what stands out. Give the subject and its kind. Asking again for the same subject returns the brief already written, free. Do not use it for credit or housing decisions. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
+  llm: "A short brief on one person or company before you meet them: who they are, what the record shows, what stands out. Give the subject and its kind. Asking again for the same subject returns the brief already written, free. Do not use it for credit or housing decisions. Charged in MentionFox credits; the cost of a call is in the tool description on the server and the plans are at https://mentionfox.com/pricing?ref=dify."
 parameters:
   - name: subject
     type: string

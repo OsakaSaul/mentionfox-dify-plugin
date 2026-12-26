@@ -30,7 +30,7 @@ Outbound HTTPS to `mentionfox.com` only. No inbound endpoints, no files. Python 
 
 ## Notes
 
-Do not use any result for credit, employment, insurance or housing decisions about a person. A name match is not an identity: give the employer or domain when the name is common.
+Do not use any result for credit, insurance or housing decisions about a person. A name match is not an identity: give the employer or domain when the name is common.
 
 ## Privacy
 
